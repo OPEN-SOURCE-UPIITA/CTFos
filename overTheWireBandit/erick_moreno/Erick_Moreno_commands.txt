@@ -18,3 +18,5 @@ ls -la
 11 rot13= tr 'A-Za-z' 'N-ZA-Mn-za-m' <<< "cadena de carcateres"
 12 xxd -r data.bin data.1(pasa de hexdump a binario) gunzip para .gz bunzip2 .bz2 tar -xf para .tar y mv para mover o renombrar
 13 ssh bandit14@bandit.labs.overthewire.org -p 2220 -i /home/kali/bandit14.private chmod 600 bandit14.private 
+14 es con nc por texto plano nc host puerto
+15 es con openssl por ser ssl/tls openssl s_client host:puerto
