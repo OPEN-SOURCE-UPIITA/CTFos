@@ -1,4 +1,7 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 6fbd7df933e14e40a249aa7578c0964206e0037c
 Bandit 0 commands:
 ssh bandit0@bandit.labs.overthewire.org -p 2220
 ls
@@ -98,15 +101,15 @@ ssh bandit13@bandit.labs.overthewire.org -p 2220
 ls -la
 cat sshkey.private
 exit
-scp -P 2220 bandit13@bandit.labs.overthewire.org:sshkey.private .
-ls -l sshkey.private
+scp -P 2220 bandit13@bandit.labs.overthewire.org:sshkeyprivate .
+ls -l sshkeyprivate
 chmod 600 sshkey.private
 ls -l sshkey.private
-ssh bandit14@bandit.labs.overthewire.org -p 2220 -i sshkey.private
+ssh bandit14@bandit.labs.overthewire.org -p 2220 -i sshkeyprivate
 cat /etc/bandit_pass/bandit14
 
 Bandit 14 commands:
-ssh bandit14@bandit.labs.overthewire.org -p 2220 -i sshkey.private
+ssh bandit14@bandit.labs.overthewire.org -p 2220 -i sshkeyprivate
 nc localhost 30000
 aaWecNkG4FhxJQxz07uiwzVP6bJiYS65
 
