@@ -1,40 +1,40 @@
-Bandit 0
+Bandit 0:
 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
 
-Bandit 1
+Bandit 1:
 PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
 
-Bandit 2
+Bandit 2:
 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
 
-Banndit 3 
+Banndit 3: 
 xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
 
-Bandit 4 
+Bandit 4:
 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
 
-BANDIT 5 
+BANDIT 5:
 pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
 
-BANDIT 6
+BANDIT 6:
 Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
 
-BANDIT 7
+BANDIT 7:
 VR1ljMayciFxbnUokuQmJFw6QC9VKtub
 
-BANDIT 8
+BANDIT 8:
 EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
 
-BANDIT 9
+BANDIT 9:
 B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
 
-BANDIT 10
+BANDIT 10:
 pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro 
 
-BANDIT 11
+BANDIT 11:
 GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
 
-BANDIT 12
+BANDIT 12:
 qQYQiHOBPR8zR61qxYqX45quvihF2uzk
 
 BANDIT 13: 
@@ -47,4 +47,16 @@ BANDIT 15:
 pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
 
 BANDIT 16:
-kS0Hf0u5HiXFwKMKFqXvPd0TNGGa0X8V
+kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
+
+BANDIT 17:
+ssh -p 2220 bandit17@bandit.labs.overthewire.org -i directorio/bandit16.private
+
+BANDIT 18:
+OQxXZjELndr90zuhOTDYBEomI0SZITXI
+
+BANDIT 19:
+KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
+
+BANDIT 20:
+4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA
