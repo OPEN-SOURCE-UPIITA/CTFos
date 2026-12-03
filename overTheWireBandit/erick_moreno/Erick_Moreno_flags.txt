@@ -46,3 +46,15 @@ pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
 
 Password15:
 kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
+
+Password16:
+ssh bandit17@bandit.labs.overthewire.org -p 2220 -i /home/kali/bandit16.private 
+
+Password17:
+OQxXZjELndr90zuhOTDYBEomI0SZITXI
+
+Password18:
+KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
+
+Password19:
+4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA
