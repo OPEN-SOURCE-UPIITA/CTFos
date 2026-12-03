@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Bandit 0 commands:
 ssh bandit0@bandit.labs.overthewire.org -p 2220
 ls
@@ -130,4 +131,4 @@ chmod 600 sshkey.private
 
 Bandit 17 commands:
 //Desde el directorio donde está el archivo sshkey (Documents/Bandit16)
-ssh bandit17@bandit.labs.overthewire.org -p 2220 -i sshkey.private
+ssh bandit17@bandit.labs.overthewire.org -p 2220 -i sshkey private
