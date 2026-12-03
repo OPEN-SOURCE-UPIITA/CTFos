@@ -1,0 +1,16 @@
+bandit00: ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+bandit01: 263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+bandit02: MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+bandit03: 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+bandit04: 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+bandit05: HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+bandit06: morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj
+bandit07: dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+bandit08: 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+bandit09: FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
+bandit10: dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
+bandit11: 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4*
+bandit12: FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
+bandit13: MU4VWeTyJk8ROof1qqmcBPaLh7lDCPvS
+bandit14: 8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo
+bandit15: 
