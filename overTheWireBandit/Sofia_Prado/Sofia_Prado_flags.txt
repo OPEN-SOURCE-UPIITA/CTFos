@@ -12,3 +12,9 @@ pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
 GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
 qQYQiHOBPR8zR61qxYqX45quvihF2uzk
 aaWecNkG4FhxJQxz07uiwzVP6bJiYS65
+pbLYuZtTg4MgaqfJx8jbA9gKKGqM68A7
+kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
+ssh -p 2220  bandit17@bandit.labs.overthewire.org -i /home/sofia/Escritorio/16final.private
+OQxXZjELndr90zuhOTDYBEomI0SZITXI
+KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
+4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA
