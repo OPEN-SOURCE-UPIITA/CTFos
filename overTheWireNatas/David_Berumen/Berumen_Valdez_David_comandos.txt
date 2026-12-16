@@ -1,2 +1,4 @@
 Natas 2, tienes que explotar la vulnerabilidad de qeu puedes acceder a los /files 
 Natas3, se tiene que usar /robots.txt, el cual es un programa que nos dice las carpetas a las que se tiene acceso y en otra nos dice que no tienes acceso
+Ntas4, se usa curl, usas como referencia natas5, le mandas tu usario y contraseña y te devuelve el usuario en el encabezado de la respuesta
+
