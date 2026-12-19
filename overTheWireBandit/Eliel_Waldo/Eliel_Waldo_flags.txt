@@ -48,3 +48,18 @@ kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
 
 Bandit 16 flag:
 //Dió una sshkey.private
+
+//en el lvl 17 está la contraseña sin el privatekey
+kS0Hf0u5HiXFwKMKFqXvPdOTNGGa0X8V
+
+Bandit 17 flag:
+OQxXZjELndr90zuhOTDYBEomI0SZITXI
+
+Bandit 18 flag:
+KpsOfPkcP7i1FlIExk2QEjyt6dw8dxZI
+
+Bandit 19 flag:
+4pIjcunZ0fK2vmp3IwfG8Vf7VhxD6pOA
+
+Bandit 20 flag:
+bW9kBv5WC3P4yoDyf12LSdGuNz5ka6hY
